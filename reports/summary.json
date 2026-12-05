@@ -1,0 +1,23 @@
+{
+  "rows": 64000,
+  "arm_counts": {
+    "Mens E-Mail": 21307,
+    "No E-Mail": 21306,
+    "Womens E-Mail": 21387
+  },
+  "srm_p_value": 0.9036929575604196,
+  "planning_baseline": 0.01,
+  "planning_absolute_mde": 0.002,
+  "planning_per_arm": 51597,
+  "planning_total_three_arms": 154791,
+  "planning_power": 0.8,
+  "max_abs_covariate_smd": 0.008630731202832915,
+  "peeking_simulation": {
+    "replications": 4000,
+    "days": 30,
+    "users_per_arm_day": 200,
+    "null_probability": 0.05,
+    "fixed_end_false_positive_rate": 0.04525,
+    "any_day_false_positive_rate": 0.2845
+  }
+}
